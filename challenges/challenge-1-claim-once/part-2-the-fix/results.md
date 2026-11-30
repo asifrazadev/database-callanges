@@ -1,6 +1,6 @@
 # Challenge 1, part 2: the fix
 
-Recorded 2026-10-29 12:49 UTC with Node.js 22.22.2, SQLite 3.51.2, PostgreSQL 17.11, MySQL 8.4.13.
+Recorded 2026-11-30 14:49 UTC with Node.js 26.13.1, SQLite 3.54.1, PostgreSQL 17.12, MySQL 8.4.13.
 
 ## Step by step
 
@@ -29,9 +29,9 @@ Two watcher processes started at the same moment, 200 tasks, a poll every 50 ms.
 
 | database | claim | tasks | sessions | tasks with two sessions | races caught | left pending |
 | --- | --- | --- | --- | --- | --- | --- |
-| sqlite | condition | 200 | 200 | 0 | 89 | 0 |
+| sqlite | condition | 200 | 200 | 0 | 73 | 0 |
 | sqlite | one-statement | 200 | 200 | 0 | 0 | 0 |
-| postgres | condition | 200 | 200 | 0 | 124 | 0 |
-| postgres | one-statement | 200 | 200 | 0 | 22 | 0 |
-| mysql | condition | 200 | 200 | 0 | 146 | 0 |
+| postgres | condition | 200 | 200 | 0 | 136 | 0 |
+| postgres | one-statement | 200 | 200 | 0 | 13 | 0 |
+| mysql | condition | 200 | 200 | 0 | 141 | 0 |
 | mysql | one-statement | 200 | 200 | 0 | 0 | 0 |
