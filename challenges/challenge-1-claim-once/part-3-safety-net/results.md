@@ -1,6 +1,6 @@
 # Challenge 1, part 3: the safety net
 
-Recorded 2026-10-29 12:49 UTC with Node.js 22.22.2, SQLite 3.51.2, PostgreSQL 17.11, MySQL 8.4.13.
+Recorded 2026-11-30 14:49 UTC with Node.js 26.13.1, SQLite 3.54.1, PostgreSQL 17.12, MySQL 8.4.13.
 
 ## The database refuses a second session
 
@@ -18,9 +18,9 @@ Two watcher processes, 200 tasks, the unique index in place. "owner mismatch" co
 
 | database | claim | tasks | sessions | tasks with two sessions | refused by the index | owner mismatch |
 | --- | --- | --- | --- | --- | --- | --- |
-| sqlite | read-then-update | 200 | 200 | 0 | 95 | 94 |
+| sqlite | read-then-update | 200 | 200 | 0 | 84 | 82 |
 | sqlite | condition | 200 | 200 | 0 | 0 | 0 |
-| postgres | read-then-update | 200 | 200 | 0 | 112 | 112 |
+| postgres | read-then-update | 200 | 200 | 0 | 116 | 116 |
 | postgres | condition | 200 | 200 | 0 | 0 | 0 |
-| mysql | read-then-update | 200 | 200 | 0 | 155 | 155 |
+| mysql | read-then-update | 200 | 200 | 0 | 179 | 179 |
 | mysql | condition | 200 | 200 | 0 | 0 | 0 |
